@@ -27,7 +27,7 @@ export default function Footer() {
         <div className="md:col-span-2">
           <div className="flex items-center gap-3">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/logo.png" alt="Voyager Nuts logo" className="h-12 w-12 shrink-0 rounded-full bg-cream object-contain p-1" />
+            <img src={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ''}/logo.png`} alt="Voyager Nuts logo" className="h-12 w-12 shrink-0 rounded-full bg-cream object-contain p-1" />
             <p className="font-serif-luxe text-3xl font-bold">Voyager <span className="text-saffron">Nuts</span></p>
           </div>
           <p className="mt-3 max-w-sm text-sm leading-relaxed text-cream/65">Nature’s finest harvest, curated for the connoisseur. From Pulwama orchards to your table — traceable, tested, and roasted slow.</p>

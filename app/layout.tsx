@@ -18,7 +18,7 @@ const jetbrains = JetBrains_Mono({ subsets: ['latin'], weight: ['400', '500', '6
 export const metadata: Metadata = {
   title: 'Voyager Nuts — Luxury Indian Dry Fruits & Gifting',
   description: 'Kashmiri Mamra almonds, Goan W180 cashews, Mongra saffron and bespoke festive hampers. Farm-direct, nitrogen-flushed, FSSAI certified.',
-  icons: { icon: '/logo.png' },
+  icons: { icon: `${process.env.NEXT_PUBLIC_BASE_PATH ?? ''}/logo.png` },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

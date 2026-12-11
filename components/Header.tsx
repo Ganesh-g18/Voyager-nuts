@@ -33,7 +33,7 @@ export default function Header() {
       <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3.5 sm:px-6 lg:px-8">
         <button onClick={() => nav('home')} className="flex items-center gap-3 text-left" aria-label="Voyager Nuts home">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/logo.png" alt="" className="h-11 w-11 shrink-0 rounded-full bg-page object-contain p-0.5 ring-1 ring-ink/10" />
+          <img src={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ''}/logo.png`} alt="" className="h-11 w-11 shrink-0 rounded-full bg-page object-contain p-0.5 ring-1 ring-ink/10" />
           <span>
             <span className="block font-serif-luxe text-[1.35rem] font-bold leading-none tracking-tight">Voyager <span className="text-saffron">Nuts</span></span>
             <span className="mt-0.5 block text-[9px] font-bold uppercase tracking-[0.32em] text-muted">Est. Kashmir · India</span>
