@@ -1,0 +1,6 @@
+node_modules/
+.next/
+.freebuff/
+*.tsbuildinfo
+.env
+.env.local
